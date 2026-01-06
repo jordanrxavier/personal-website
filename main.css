@@ -1,0 +1,128 @@
+/* General styles */
+html {
+  background-color: white;
+  font-size: 100%; /* Base font size for responsive rem units */
+}
+
+body {
+  font-family: 'Courier New', monospace;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navigation */
+#nav {
+  background-color: white;
+  padding: 10px;
+  margin: 0;
+  font-size: 1.25rem; /* Use relative units for responsive text */
+  top: 0;
+  position: sticky; /* Keeps navigation fixed at the top */
+  z-index: 1000; /* Ensures navigation is above other elements */
+}
+
+/* Paragraphs */
+p {
+  background-color: inherit;
+  color: black;
+  padding: 10px; /* Added padding for better spacing */
+  text-align: center;
+}
+
+/* Links */
+a, a:focus, a:active {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:hover {
+  background-color: #E2A06F;
+  border-radius: 15px;
+  opacity: .7;
+  color: black;
+  transition: transform 0.2s ease; /* Smooth transition for scaling */
+  transform: scale(1.1); /* Slightly increase size on hover */
+}
+
+/* Headings */
+h1 {
+  color: black;
+  text-align: center;
+  font-weight: normal;
+  font-size: 3rem; /* Responsive heading size */
+  margin: 0.5em 0; /* Improved spacing */
+}
+
+/* General content containers */
+.content {
+  text-align: center;
+  background: none;
+  margin: 0 auto;
+  max-width: 90%; /* Improved container width for smaller screens */
+}
+
+/* Flexible Containers */
+.container, .aboutmecontainer, .classschedulecontainer {
+  background-color: #E2A06F;
+  display: flex;
+  flex-direction: column; /* Stacks elements on smaller screens */
+  justify-content: center;
+  border: 1px solid white;
+  border-radius: 10px;
+  margin: 15px auto;
+  padding: 20px; /* Added padding for better spacing */
+  max-width: 90%; /* Limits max width for readability */
+}
+
+.aboutmecontainer {
+  background-color: #EFB5BA;
+}
+
+.classschedulecontainer {
+  background-color: #E6EFB5;
+  algi
+}
+
+.container2 {
+  opacity: 0.5;
+  background-color: white;
+  justify-content: center;
+  border: 1px solid white;
+  border-radius: 15px;
+  padding: 15px; /* Added padding */
+  margin: 15px auto;
+  max-width: 90%;
+}
+
+/* Images */
+img {
+  opacity: 75%;
+  max-width: 100%;
+  height: auto; /* Maintains aspect ratio */
+  display: block; /* Removes bottom margin/space */
+  margin: 0 auto; /* Centers images */
+}
+
+/* Text styling */
+.jordy {
+  flex-basis: 100%;
+  margin: 0; /* Improved spacing */
+}
+
+.text {
+  font-size: 1rem; /* Relative unit for responsive font size */
+  padding: 10px;
+  margin: 0;
+}
+
+/* Footer */
+#footer {
+  background-color: white;
+  color: black;
+  padding: 10px;
+  text-align: center;
+  margin: 0;
+  position: sticky; /* Keeps footer at the bottom */
+  bottom: 0;
+}
